@@ -17,6 +17,10 @@
 
 > ⚠️ **O binário `coded.exe` NÃO está neste repositório.** Ele é grande (~278 MB) e é baixado/gerado por `fetch-windows-coded.sh` e `build.sh`, ou obtido no pacote `coded-windows-package.zip` de uma Release. O instalador `install-coded.ps1` instala o pacote já gerado.
 
+## Modos e arquitetura
+
+Veja [MODOS.md](MODOS.md) — o que é nativo do OpenCode, o que adicionamos, a lista de agents/commands desta edição e como funciona o `coded-unlock`.
+
 ## O que este repositório inclui
 
 | Caminho | Conteúdo |
