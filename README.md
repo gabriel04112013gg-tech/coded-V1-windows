@@ -17,6 +17,12 @@
 
 > ⚠️ **O binário `coded.exe` NÃO está neste repositório.** Ele é grande (~278 MB) e é baixado/gerado por `fetch-windows-coded.sh` e `build.sh`, ou obtido no pacote `coded-windows-package.zip` de uma Release. O instalador `install-coded.ps1` instala o pacote já gerado.
 
+## Interface do CODE
+
+Captura real do TUI executando `~/.local/bin/coded` — logo rebrandado, sessão ativa, prompt e agente padrão:
+
+![Interface do CODE](docs/coded-interface-tui.png)
+
 ## Modos e arquitetura
 
 O **OpenCode** é o motor; o **CODE** é a camada de identidade, modos, trava e preservação adicionada sobre ele. Detalhes em [MODOS.md](MODOS.md).
