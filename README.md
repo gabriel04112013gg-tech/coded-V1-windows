@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/code-banner.png" alt="CODE v0.1.2" width="900">
+</p>
+
 # CODE para Windows (coded-V1)
 
 [![License](https://img.shields.io/github/license/gabriel04112013gg-tech/coded-V1-windows)](https://github.com/gabriel04112013gg-tech/coded-V1-windows/blob/main/LICENSE)
